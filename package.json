@@ -1,0 +1,24 @@
+{
+  "name": "random-number-app",
+  "version": "1.0.0",
+  "description": "Learning node.js capability",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite",
+    "dev:server": "node server.js",
+    "dev": "concurrently \"npm:dev:client\" \"npm:dev:server\"",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "author": "Rachmat",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
